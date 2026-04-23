@@ -1,0 +1,11 @@
+# Built files
+app/build/
+build/
+.gradle/
+
+# Local config
+local.properties
+
+# IDE files
+.idea/
+*.iml
